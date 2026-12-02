@@ -1,9 +1,57 @@
 {
-  "generated_at": "2026-11-19 12:39",
-  "source_feed": "https://www.statsforvalteren.no/innlandet/nyheter/rss",
-  "total_items_fetched": 20,
+  "generated_at": "2026-12-02 18:00",
+  "source_feed": "https://www.statsforvalteren.no/innlandet/nyheter/rss, https://www.nrk.no/innlandet/siste.rss",
+  "total_items_fetched": 40,
   "relevant_items": 10,
   "items": [
+    {
+      "title": "Vang kommune styrker rettssikkerheten etter tilsyn: – Godt utgangspunkt for å bli enda bedre",
+      "link": "https://www.statsforvalteren.no/nb/innlandet/kommune-og-tjenesteaktor/helse--og-omsorgstjenester/nyheter/2026/12/vang-kommune-styrker-rettssikkerheten-etter-tilsyn--godt-utgangspunkt-for-a-bli-enda-bedre/",
+      "date": "2026-12-02 08:30",
+      "plain_summary": "Statsforvalteren har gjennomført tilsyn med helse- og omsorgstjenestene til personer med utviklingshemming i Vang kommune",
+      "category": "public_announcement",
+      "source": "Statsforvalteren i Innlandet"
+    },
+    {
+      "title": "Nå kan du søke om tilskudd til tiltak for å ivareta natur!",
+      "link": "https://www.statsforvalteren.no/nb/innlandet/nyheter/2026/12/na-kan-du-soke-om-tilskudd-til-tiltak-for-a-ivareta-natur/",
+      "date": "2026-12-01 12:00",
+      "plain_summary": "Fristen for å søke er 15",
+      "category": "public_announcement",
+      "source": "Statsforvalteren i Innlandet"
+    },
+    {
+      "title": "Nye utslippstillatelser til rakfiskprodusenter i Valdres",
+      "link": "https://www.statsforvalteren.no/nb/innlandet/naringorganisasjon/tillatelse-til-a-forurense/nyheter/2026/11/nye-utslippstillatelser-til-rakfiskprodusenter-i-valdres/",
+      "date": "2026-11-30 20:49",
+      "plain_summary": "Seks rakfiskprodusenter i Valdres har fått nye og oppdaterte utslippstillatelser etter forurensningsloven",
+      "category": "public_announcement",
+      "source": "Statsforvalteren i Innlandet"
+    },
+    {
+      "title": "Samlet flyktningtjenestene i Innlandet til kompetansedager",
+      "link": "https://www.statsforvalteren.no/nb/innlandet/kommune-og-tjenesteaktor/integrering-og-bosetting/nyheter/2026/11/samlet-flyktningtjenestene-i-innlandet-til-kompetansedager/",
+      "date": "2026-11-30 18:02",
+      "plain_summary": "Forrige uke var representanter fra flyktningtjenestene og kommunale voksenopplæringssenter i Innlandet samlet til faglig påfyll, erfaringsdeling og nettverksbygging på Hamar",
+      "category": "public_announcement",
+      "source": "Statsforvalteren i Innlandet"
+    },
+    {
+      "title": "Prosjektskjønn 2027",
+      "link": "https://www.statsforvalteren.no/nb/innlandet/tilskudd/2027/01/prosjektskjonn-2027/",
+      "date": "2026-11-30 14:24",
+      "plain_summary": "Statsforvalteren inviterer kommunene til å søke om skjønnsmidler til fornyingsprosjekter innen 29",
+      "category": "public_announcement",
+      "source": "Statsforvalteren i Innlandet"
+    },
+    {
+      "title": "Relasjoner som virker: Trygge voksne gir trygg ungdom",
+      "link": "https://www.statsforvalteren.no/nb/innlandet/nyheter/2026/11/relasjoner-som-virker-trygge-voksne-gir-trygg-ungdom/",
+      "date": "2026-11-20 09:50",
+      "plain_summary": "Nær 300 deltakere fylte salen da Statsforvalteren i Innlandet og Innlandet fylkeskommune inviterte til fagdag om relasjoner mellom voksne og ungdom",
+      "category": "public_announcement",
+      "source": "Statsforvalteren i Innlandet"
+    },
     {
       "title": "120 nye statsborgere samlet til feiring på Lillehammer",
       "link": "https://www.statsforvalteren.no/nb/innlandet/privatperson/statsborgerseremonier/nyheter/2026/11/120-nye-statsborgere-samlet-til-feiring-pa-lillehammer/",
@@ -16,7 +64,7 @@
       "title": "Stort trøkk på sosiale tjenester",
       "link": "https://www.statsforvalteren.no/nb/innlandet/kommune-og-tjenesteaktor/sosiale-tjenester-i-nav/nyheter/2026/11/stort-trokk-pa-sosiale-tjenester/",
       "date": "2026-11-11 11:31",
-      "plain_summary": "Stort trøkk på sosiale tjenester: Todagerssamling for Nav-kontorene i Innlandet\nHva er sosialhjelp i 2026, og veien videre inn i 2027? \nMed dette spørsmålet ønsket avdelingsdirektør Bente N",
+      "plain_summary": "Hva er sosialhjelp i 2026, og veien videre inn i 2027? Med dette spørsmålet ønsket avdelingsdirektør Bente N",
       "category": "public_announcement",
       "source": "Statsforvalteren i Innlandet"
     },
@@ -33,54 +81,6 @@
       "link": "https://www.statsforvalteren.no/nb/innlandet/nyheter/2026/11/h.m.-kongen-besoker-ostre-toten-og-gjovik",
       "date": "2026-11-06 15:40",
       "plain_summary": "Hans Majestet Kong Haakon besøker Østre Toten og Gjøvik den 18",
-      "category": "public_announcement",
-      "source": "Statsforvalteren i Innlandet"
-    },
-    {
-      "title": "Trygge bomiljø og gode boliger krever samarbeid på tvers",
-      "link": "https://www.statsforvalteren.no/nb/innlandet/kommune-og-tjenesteaktor/samfunns-og-arealplanlegging/nyheter/2026/11/trygge-bomiljo-og-gode-boliger-krever-samarbeid-pa-tvers/",
-      "date": "2026-11-04 09:57",
-      "plain_summary": "Hvordan kan kommunene møte framtidas behov for boliger, tjenester og inkluderende lokalsamfunn? Dette var tema da rundt 100 ledere, fagfolk og tjenesteytere fra kommuner i hele Innlandet samlet seg til samlingen \"Trygge bomiljø og gode boliger for...",
-      "category": "public_announcement",
-      "source": "Statsforvalteren i Innlandet"
-    },
-    {
-      "title": "Sammen skal de få mer mat fra Innlandet inn i Forsvaret",
-      "link": "https://www.statsforvalteren.no/nb/innlandet/kommune-og-tjenesteaktor/landbruk-for-kommunen/nyheter/2026/11/sammen-skal-de-fa-mer-mat-fra-innlandet-inn-i-forsvaret/",
-      "date": "2026-11-03 12:48",
-      "plain_summary": "Et samarbeid skal gi soldatene på Terningmoen og Rena leir mer norsk og regional mat",
-      "category": "public_announcement",
-      "source": "Statsforvalteren i Innlandet"
-    },
-    {
-      "title": "Kunnskapsministeren besøkte Raufoss skole",
-      "link": "https://www.statsforvalteren.no/nb/innlandet/kommune-og-tjenesteaktor/barnehage-og-skole--for-eiere-og-ansatte/nyheter/2026/10/kunnskapsministeren-besokte-raufoss-skole/",
-      "date": "2026-10-30 17:15",
-      "plain_summary": "Kunnskapsminister Kari Nessa Nordtun besøkte onsdag Raufoss skole i Vestre Toten kommune for samtaler om aktuelle utfordringer og utviklingsarbeid i grunnskolen",
-      "category": "public_announcement",
-      "source": "Statsforvalteren i Innlandet"
-    },
-    {
-      "title": "Diskuterte muligheter og utfordringer i Midt-Gudbrandsdalen",
-      "link": "https://www.statsforvalteren.no/nb/innlandet/kommune-og-tjenesteaktor/kommunal-forvaltning/nyheter/2026/10/midt-gudbrandsdalen-motte-statsforvalteren/",
-      "date": "2026-10-30 10:05",
-      "plain_summary": "Genetisk viktig ulv, hyttefolk i fred og i krise, forventningsgap og kommunestruktur",
-      "category": "public_announcement",
-      "source": "Statsforvalteren i Innlandet"
-    },
-    {
-      "title": "Høring om Håmmålsfjellet-Sålekinna som vinterbeite for Fosenreinen",
-      "link": "https://www.statsforvalteren.no/nb/innlandet/kommune-og-tjenesteaktor/samfunns-og-arealplanlegging/nyheter/2026/10/horing-om-hammalsfjellet-salekinna-som-vinterbeite-for-fosenreinen/",
-      "date": "2026-10-27 17:23",
-      "plain_summary": "Statsforvalteren i Innlandet har avgitt sin høringsuttalelse til konsekvensutredningen om vinterbeite for Fosenreinen",
-      "category": "public_announcement",
-      "source": "Statsforvalteren i Innlandet"
-    },
-    {
-      "title": "Meløyfloen naturreservat har blitt utvidet",
-      "link": "https://www.statsforvalteren.no/nb/innlandet/kommune-og-tjenesteaktor/natur-og-miljovern/nyheter/2026/10/meloyfloen-naturreservat-har-blitt-utvidet/",
-      "date": "2026-10-27 11:43",
-      "plain_summary": "Meløyfloen naturreservat har blitt utvidet. Fredag 23. oktober 2026 ble Meløyfloen naturreservat i Folldal kommune utvidet ved kongelig resolusjon.",
       "category": "public_announcement",
       "source": "Statsforvalteren i Innlandet"
     }

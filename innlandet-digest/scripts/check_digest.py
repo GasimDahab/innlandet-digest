@@ -22,8 +22,8 @@ def check(d: dict) -> list[str]:
                 errors.append(f"Item {i}: missing or empty '{field}'")
         if it.get("link") and not it["link"].startswith("http"):
             errors.append(f"Item {i}: link does not look like a URL")
-        if len(it.get("plain_summary", "")) < 10:
-            errors.append(f"Item {i}: summary too short")
+        if len(it.get("plain_summary", "")) < 15:
+            errors.append(f"Item {i}: summary too short (minimum 15 characters)")
     return errors
 
 def main():
