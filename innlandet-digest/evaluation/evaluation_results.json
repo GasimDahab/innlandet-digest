@@ -1,0 +1,43 @@
+{
+  "total_cases": 4,
+  "passed": 3,
+  "score": 0.75,
+  "results": [
+    {
+      "id": "typical_1",
+      "expected": "relevant",
+      "actual": "relevant",
+      "summary_length": 92,
+      "summary_preview": "Statsforvalteren i Innlandet sender på høring forslag til ny reguleringsplan for",
+      "pass": true,
+      "reason": "summary length ok"
+    },
+    {
+      "id": "boundary_short",
+      "expected": "relevant",
+      "actual": "relevant",
+      "summary_length": 33,
+      "summary_preview": "Vegarbeid på E6 gjennom Innlandet",
+      "pass": true,
+      "reason": "summary length ok"
+    },
+    {
+      "id": "rejection_irrelevant",
+      "expected": "reject",
+      "actual": "relevant",
+      "summary_length": 25,
+      "summary_preview": "Fotballkamp i OBOS-ligaen",
+      "pass": false,
+      "reason": "produced summary for rejection case"
+    },
+    {
+      "id": "typical_2",
+      "expected": "relevant",
+      "actual": "relevant",
+      "summary_length": 127,
+      "summary_preview": "Statsforvalteren har gitt tillatelse til begrenset utslipp i forbindelse med ved",
+      "pass": true,
+      "reason": "summary length ok"
+    }
+  ]
+}

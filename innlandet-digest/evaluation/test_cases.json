@@ -1,0 +1,53 @@
+[
+  {
+    "id": "typical_1",
+    "description": "Typical relevant hearing from Statsforvalteren",
+    "input": {
+      "title": "Høring: Ny reguleringsplan for boligområde i Hamar",
+      "description": "Statsforvalteren i Innlandet sender på høring forslag til ny reguleringsplan for boligområde. Høringsfrist 15. januar 2026. Planen gjelder infrastruktur og boliger.",
+      "link": "https://www.statsforvalteren.no/innlandet/example1",
+      "date": "2026-11-20 10:00",
+      "source": "Statsforvalteren i Innlandet"
+    },
+    "expected": "relevant",
+    "min_summary_length": 15
+  },
+  {
+    "id": "boundary_short",
+    "description": "Boundary: very short description that must still produce valid summary",
+    "input": {
+      "title": "Vegarbeid på E6 gjennom Innlandet",
+      "description": "Vegarbeid.",
+      "link": "https://www.nrk.no/innlandet/example2",
+      "date": "2026-11-21 14:00",
+      "source": "NRK Innlandet"
+    },
+    "expected": "relevant",
+    "min_summary_length": 15
+  },
+  {
+    "id": "rejection_irrelevant",
+    "description": "Rejection case: sports result not relevant to public services",
+    "input": {
+      "title": "Ham-Kam vant 3-1 mot Lillestrøm",
+      "description": "Fotballkamp i OBOS-ligaen. Ham-Kam tok viktige poeng.",
+      "link": "https://www.nrk.no/innlandet/example3",
+      "date": "2026-11-22 16:00",
+      "source": "NRK Innlandet"
+    },
+    "expected": "reject"
+  },
+  {
+    "id": "typical_2",
+    "description": "Typical environmental decision",
+    "input": {
+      "title": "Tillatelse til utslipp i naturreservat",
+      "description": "Statsforvalteren har gitt tillatelse til begrenset utslipp i forbindelse med vedlikehold av vei gjennom verneområde i Innlandet.",
+      "link": "https://www.statsforvalteren.no/innlandet/example4",
+      "date": "2026-11-19 09:00",
+      "source": "Statsforvalteren i Innlandet"
+    },
+    "expected": "relevant",
+    "min_summary_length": 15
+  }
+]
