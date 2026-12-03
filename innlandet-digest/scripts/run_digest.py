@@ -135,7 +135,7 @@ def generate_digest(items: list[dict], language: str = "no") -> dict:
 def main():
     parser = argparse.ArgumentParser(description="Innlandet Digest")
     parser.add_argument("--lang", default="no", choices=["no", "en", "pl"],
-                        help="Summary language: no, en or pl")
+                        help="Summary language: no (Norwegian), en (English), pl (Polish)")
     args = parser.parse_args()
     language = args.lang
 

@@ -107,16 +107,18 @@ def regenerate():
     if lang not in ("no", "en", "pl"):
         lang = "no"
     try:
-        # Run the pipeline with the chosen language
-        subprocess.run(
+        result = subprocess.run(
             [sys.executable, str(RUN_SCRIPT), "--lang", lang],
             cwd=str(BASE),
-            check=True,
-            timeout=120,
+            timeout=180,
             capture_output=True,
             text=True,
         )
-        notice = f"Digest regenerated in {lang}."
+        if result.returncode == 0:
+            notice = f"Digest regenerated in {lang}."
+        else:
+            err = (result.stderr or result.stdout or "unknown error")[-400:]
+            notice = f"Regeneration failed (exit {result.returncode}): {err}"
     except Exception as e:
         notice = f"Regeneration failed: {e}"
     return redirect(url_for("index", lang=lang) + f"?notice={notice}")

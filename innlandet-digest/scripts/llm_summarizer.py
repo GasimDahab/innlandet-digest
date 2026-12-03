@@ -69,13 +69,16 @@ Description: {desc}
         except Exception as e:
             print(f"LLM call failed ({e}), falling back to deterministic summary")
     
-    # Deterministic fallback
+    # Deterministic fallback – also honour REJECT for clearly irrelevant items
+    combined = (title + " " + desc).lower()
+    reject_keywords = ["fotball", "ham-kam", "ski", "konsert", "kjendis", "været", "vær ", "omsetning", "bedrift øker"]
+    if any(k in combined for k in reject_keywords) or (not title.strip() and not desc.strip()):
+        return ""  # treat as REJECT
     text = desc if len(desc) >= 20 else title
     first = text.split(".")[0].strip()
     if len(first) > 200:
         first = first[:197] + "..."
     if len(first) < 15:
         first = (title + ". " + desc)[:200]
-    # Simple language note in fallback
     prefix = {"en": "[EN] ", "pl": "[PL] "}.get(language, "")
     return prefix + (first if first else title)

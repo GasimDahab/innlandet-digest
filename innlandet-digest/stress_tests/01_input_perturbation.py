@@ -8,9 +8,14 @@ import json
 import importlib.util
 from pathlib import Path
 
-# Load llm_summarizer.py directly by absolute path (no sys.path needed)
+# Load llm_summarizer.py directly by absolute path
+# Adjusted for the nested scripts/scripts/ layout on the local machine
 ROOT = Path(__file__).resolve().parent.parent
-SUMMARIZER_PATH = ROOT / "scripts" / "llm_summarizer.py"
+SUMMARIZER_PATH = ROOT / "scripts" / "scripts" / "llm_summarizer.py"
+
+if not SUMMARIZER_PATH.exists():
+    # Fallback to the non-nested location if present
+    SUMMARIZER_PATH = ROOT / "scripts" / "llm_summarizer.py"
 
 spec = importlib.util.spec_from_file_location("llm_summarizer", SUMMARIZER_PATH)
 llm_mod = importlib.util.module_from_spec(spec)

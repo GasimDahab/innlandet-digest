@@ -5,7 +5,8 @@ Safe-operation controls for the Innlandet Digest harness.
 import os
 from pathlib import Path
 
-MAX_ITEMS_PER_RUN = 50          # Cost control / kill switch
+MAX_ITEMS_PER_RUN = 50          # Item-count kill switch
+MAX_TOKENS_ESTIMATE = 8000     # Rough token budget note (not enforced in this version)          # Cost control / kill switch
 MAX_SUMMARY_LENGTH = 300        # Prevent runaway output
 HUMAN_APPROVAL_REQUIRED = True  # Human-in-the-loop before external publication
 

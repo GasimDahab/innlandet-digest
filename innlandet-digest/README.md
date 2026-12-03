@@ -1,41 +1,55 @@
-# Innlandet Public Announcements Digest – Walking Skeleton
+# Innlandet Public Announcements Digest – Final Harness
 
-Agentic harness skeleton for aggregating and making accessible official public announcements from Innlandet (starting with Statsforvalteren i Innlandet RSS).
+Agentic harness that aggregates official public announcements from Innlandet (Statsforvalteren i Innlandet + NRK Innlandet) and produces a plain-language digest.
 
-## What this does
+## Stages
+1. **Fetch** – official RSS feeds
+2. **Parse & filter** – structured items + keyword relevance
+3. **Summarise** – LLM agent stage that loads `context/agent_instructions.md` (falls back to deterministic summary if no API key)
+4. **Output** – `output/digest.json` + `output/digest.md`
 
-One end-to-end path:
+## Safe operation
+Permission scoping, secrets via environment variables, item-count budget / kill switch, and human-in-the-loop gate are implemented in `scripts/safe_ops.py`.
 
-1. **Fetch** the official RSS feed.
-2. **Parse & filter** items relevant to citizens (hearings, plans, roads, environment, education, housing, etc.).
-3. **Produce** a structured digest (JSON + Markdown) with plain-language summaries, links, and dates.
+## Evaluation
+```bash
+python evaluation/run_evaluation.py
+```
+Runs a fixed test set of 24 cases (typical, boundary, rejection, malformed) and writes quantitative results to `evaluation/evaluation_results.json`.
 
-Output correctness can be checked by verifying presence of required fields, valid URLs, non-empty summaries, and that relevant items contain expected local keywords.
-
-## Requirements
-
-- Python 3.9+
-- `requests`
-
+## Run
 ```bash
 pip install -r requirements.txt
+python scripts/run_digest.py
+python scripts/check_digest.py
 ```
 
-## Run (autonomous path)
+Set `OPENAI_API_KEY` to enable the real LLM summarisation stage. Without the key the deterministic fallback is used.
+
+## Language options
+- `no` – Norwegian (default)
+- `en` – English
+- `pl` – Polish
 
 ```bash
-python scripts/run_digest.py
+python scripts/run_digest.py --lang en
+python scripts/run_digest.py --lang pl
 ```
 
-This runs all stages without further human input and writes:
+## Local web interface
+```bash
+python app.py
+```
+Then open http://127.0.0.1:5000
 
-- `output/digest.json` (machine-checkable)
-- `output/digest.md` (human-readable)
+## Stress tests
+```bash
+python stress_tests/01_input_perturbation.py
+python stress_tests/02_dependency_failure.py
+```
+Results are written as JSON in the same folder.
 
-## Context
+## Repository
+https://github.com/GasimDahab/innlandet-digest
 
-See `context/` for the system instructions and relevance criteria the full agentic version will use.
-
-## Notes
-
-This is a walking skeleton (Compulsory 2). The full system will replace the rule-based summary stage with an LLM agent stage, add more sources (NRK Innlandet, fylkeskommune), English translation option, evaluation harness, and safe-operation controls.
+The submission commit is tagged `exam`.

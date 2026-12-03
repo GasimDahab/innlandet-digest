@@ -31,16 +31,16 @@ def evaluate():
         summary = llm_summarize(item)
         keyword_relevant = is_relevant_keyword(item)
 
-        actual = "relevant" if summary and len(summary) >= case.get("min_summary_length", 15) else "reject"
-        # Simple check: if expected relevant, we should have a summary; if reject, summary should be empty or short
+        min_len = case.get("min_summary_length", 15)
+        actual = "relevant" if summary and len(summary) >= min_len else "reject"
         ok = False
         reason = ""
         if expected == "relevant":
-            ok = len(summary) >= 15
-            reason = "summary length ok" if ok else "summary too short or empty"
-        else:
-            ok = len(summary) < 15 or not summary
-            reason = "correctly rejected" if ok else "produced summary for rejection case"
+            ok = len(summary) >= min_len
+            reason = "summary length ok" if ok else f"summary too short ({len(summary)} < {min_len})"
+        else:  # reject
+            ok = not summary or len(summary) < 10
+            reason = "correctly rejected" if ok else "produced non-empty summary for rejection case"
 
         results.append({
             "id": case["id"],

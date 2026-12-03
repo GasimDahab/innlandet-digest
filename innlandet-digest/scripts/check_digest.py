@@ -20,8 +20,12 @@ def check(d: dict) -> list[str]:
         for field in ["title", "link", "date", "plain_summary"]:
             if not it.get(field):
                 errors.append(f"Item {i}: missing or empty '{field}'")
-        if it.get("link") and not it["link"].startswith("http"):
-            errors.append(f"Item {i}: link does not look like a URL")
+        link = it.get("link", "")
+        if link and not (link.startswith("http://") or link.startswith("https://")):
+            errors.append(f"Item {i}: link does not look like a valid HTTP URL")
+        date = it.get("date", "")
+        if date and not (len(date) >= 10 and date[4] == "-" and date[7] == "-"):
+            errors.append(f"Item {i}: date does not look like YYYY-MM-DD")
         if len(it.get("plain_summary", "")) < 15:
             errors.append(f"Item {i}: summary too short (minimum 15 characters)")
     return errors
