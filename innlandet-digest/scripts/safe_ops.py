@@ -32,6 +32,8 @@ def secrets_policy():
 def human_gate(digest: dict) -> bool:
     """Human-in-the-loop gate before any external publication."""
     if HUMAN_APPROVAL_REQUIRED:
-        print("HUMAN GATE: Digest generated. Manual review required before publication.")
-        return False  # Always require human for this version
+        print("HUMAN GATE: Digest generated.")
+        print("Run 'python scripts/approve.py' after manual review to mark as approved.")
+        print("No output is considered published until the APPROVED flag exists.")
+        return False
     return True
